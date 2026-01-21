@@ -1,0 +1,59 @@
+{
+  "customers": [
+    {
+      "id": "17",
+      "name": "Jagtap pvrt limited",
+      "displayName": "Jagtap pvrt limited",
+      "companyName": "Jagtap pvrt limited",
+      "email": "shivamjagtap@gmail.com",
+      "phone": "8379090024",
+      "workPhone": "8379090024",
+      "mobile": "8379090022",
+      "gstTreatment": "Registered Business - Regular",
+      "gstin": "27AAGCA4900Q1ZE",
+      "receivables": "0.00",
+      "avatar": "JA",
+      "pan": "ABCDE1234F",
+      "customerType": "business",
+      "status": "active",
+      "billingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "shippingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "currency": "INR",
+      "paymentTerms": "net_15",
+      "placeOfSupply": "27 - Maharashtra",
+      "taxPreference": "taxable",
+      "exemptionReason": "",
+      "portalStatus": "disabled",
+      "contactPersons": [
+        {
+          "salutation": "mr",
+          "firstName": "shivam",
+          "lastName": "jagtap",
+          "email": "shivam@gmail.com",
+          "workPhone": "73735335889",
+          "mobile": ""
+        }
+      ],
+      "communicationPreferences": {
+        "invoiceReminders": false,
+        "recurringInvoiceAutoEmail": false,
+        "paymentReceipts": false,
+        "portalNotifications": false
+      },
+      "createdAt": "2026-01-20T07:14:55.865Z"
+    }
+  ],
+  "nextCustomerId": 18
+}
